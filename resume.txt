@@ -1,0 +1,29 @@
+Name: Gopal Krishna
+
+About: B.Tech CSE (AIML) student interested in machine learning, data analysis, and software development.
+
+Education:
+Degree: B.Tech CSE (AIML)
+University: Gla University
+Year: 2026
+
+Skills:
+- Python
+- Java
+- Machine Learning
+- Data Analysis
+- Pandas
+- NumPy
+
+Projects:
+Project name: Resume Portfolio Generator
+Description: An AI-powered tool that reads resume information and generates a personal portfolio website using Gemini API.
+Technologies: Python, Gemini API, HTML, CSS
+
+Experience:
+Fresher
+
+Contact:
+Email: krishreignstu@gmail.com
+GitHub: krishreignstu
+LinkedIn: krishreignstu
